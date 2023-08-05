@@ -52,6 +52,7 @@ Templates must:
 - Deploy and be replicable
     - We will be checking the public endpoints within the parent and offspring templates that are made to see if they are replicable.
 - Have three sections of documentation, photos encouraged.
+    - Overview, Highlights, More Info
     - Great examples we have seen that we consider to be close to the bar as it stands:
         - https://railway.app/template/L22H6p
         - https://railway.app/template/authorizer
