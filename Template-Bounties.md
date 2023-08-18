@@ -43,7 +43,7 @@ We will have a channel #templates on Discord to answer any questions related to 
 
 We will operate on a Net-60 model. Once a template goes under the review process, we will confirm with you that it is eligible for payout. If considered eligible, we ask that you give us 60 days to process the payout as we need to report this within our financials. *(Railway accounts for every penny we spend, only way we stay compliant.)*
 
-After template review, our operations team will confirm the payout once approved, we will then ask for a paypal email/bitcoin wallet and we will send over the value amount of your work.
+After template review, our operations team will confirm the payout once approved, we will then ask for preferred payout and we will send over the value amount of your work.
 
 ### Criteria for Payout:
 
@@ -58,7 +58,7 @@ Templates must:
         - https://railway.app/template/authorizer
         - https://railway.app/template/ZBnDBU
         - https://railway.app/template/guiCBv
-- Must have a valid PayPal, https://www.buymeacoffee.com/, or accept payment through GitHub Sponsorship
+- Must be able to receive payment via, https://www.buymeacoffee.com/, or accept payment through GitHub Sponsorship
 
 For more info on how to make a Template: https://docs.railway.app/reference/templates
 
