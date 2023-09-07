@@ -120,6 +120,8 @@ TL;DR
 
 - Once a template clears all checks, the developer will be guided through Railway's payout process. Details of the rewards, including amount and mode of payment, will be communicated transparently via email.
 
+- If there are two submissions on a Template submitted within the same time during the program period. Railway will execute a payout to the that met the criteria. Railway will credit the platform costs of developing the Template for some or all submissions.
+
 ### 6.4 Quality & Continuity
 
 ### 6.4.1 Feedback Loop
